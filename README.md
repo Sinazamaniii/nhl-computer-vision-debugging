@@ -1,7 +1,7 @@
 # nhl-computer-vision-debugging
 NHL Stenden University - Computer Vision assignment solutions (debugging exercises)
 
-This repository contains debbuging exercises for computer vision assignmnets.
+This repository contains debugging exercises for computer vision assignments.
 
 ## Exercises
 1. Fixing index issue with python sets
@@ -9,7 +9,7 @@ This repository contains debbuging exercises for computer vision assignmnets.
 3. fixing Precision-Recall plot axes and data loading
 4. GAN training* - Fixing batch size and display bugs
 
-## Requirement 
+## Requirements 
 - Python 3.8+
 - numpy
 - matplotlib
@@ -17,9 +17,9 @@ This repository contains debbuging exercises for computer vision assignmnets.
 - torchvision
 
 ## How to run
-Run each function directly. Testes and points are included at the bottom of each exercises.
+Run each function directly. tests and points are included at the bottom of each exercises.
 Make sure to install requirements first:
 
 
 '''bash
-pip install numpy, matplotlib, torch, torchvision
+pip install numpy matplotlib torch torchvision
